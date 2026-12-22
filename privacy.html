@@ -88,7 +88,7 @@
         
         <div class="legal-alert">
           <p>
-            <strong>Our Privacy Pledge:</strong> At Night Pipers, we believe the inner world is sacred. Your journal entries, birth details, mood check-ins, and daily reflections belong exclusively to you. We do not sell your personal data, nor do we use your private thoughts to train public foundational AI models.
+            <strong>Our Privacy Pledge:</strong> At Night Pipers, we believe the inner world is sacred. Your journal entries, birth details, mood check-ins, and daily reflections belong exclusively to you. We do not sell your personal data, nor do we use your private thoughts to train public foundational AI models. My Palm Reader uses Google Gemini, which has its own terms: see section 4.
           </p>
         </div>
 
@@ -162,12 +162,25 @@
         </ul>
 
         <h2>4. The Role of Artificial Intelligence & Reflection</h2>
+        <h3>Mind Your Stars</h3>
         <p>
-          Our proprietary reflection engine utilizes advanced AI models to connect themes across your astrological transits and daily reflections.
+          In <strong>Mind Your Stars</strong>, our proprietary reflection engine utilizes advanced AI models to connect themes across your astrological transits and daily reflections.
         </p>
         <ul>
           <li><strong>Ephemeral Processing:</strong> Prompts sent for contextual reflection analysis are processed in transient inference environments and are not permanently retained by LLM infrastructure providers.</li>
           <li><strong>No Model Training:</strong> Your private journal entries, dreams, emotional disclosures, and birth details are strictly barred from training public generative models.</li>
+        </ul>
+
+        <h3 id="ai-my-palm-reader">My Palm Reader</h3>
+        <p>
+          In <strong>My Palm Reader</strong>, AI-written readings and chat answers are written by Google Gemini, an AI service from Google. The two points above do not apply to My Palm Reader.
+        </p>
+        <ul>
+          <li><strong>Sent for readings:</strong> Short notes about your hand and your birth chart, such as planet signs and houses, the Moon's nakshatra and the order of your life periods. Your name, birth date and birth place are not sent.</li>
+          <li><strong>Sent for chat:</strong> Your question, recent messages in the chat, your first name, the topics you chose to focus on, and a short summary of your signs, palm lines, reading and tarot card. Your birth date and birth place are not added, but anything you type in the chat is sent.</li>
+          <li><strong>Never sent:</strong> Your palm photos.</li>
+          <li><strong>How Google may use it:</strong> Google's free service may use this information to improve its products and AI models. See the <a href="https://ai.google.dev/gemini-api/terms" style="color: var(--lunar-blue);">Gemini API terms</a>. Please do not type sensitive personal information in the chat.</li>
+          <li><strong>Your choice:</strong> You can choose a simpler palm reading that is written on your phone without AI. The life reading can only be written with AI.</li>
         </ul>
 
         <h2 id="account-deletion">5. User Rights, Data Export & Account Deletion</h2>
@@ -206,6 +219,7 @@
           <li><strong>Authentication Providers:</strong> Apple (Sign in with Apple) and Google (Google Identity Services) for tokenized, secure logins.</li>
           <li><strong>Cloud Infrastructure:</strong> AWS / Google Cloud Platform for hosting encrypted databases and serverless APIs.</li>
           <li><strong>Supabase:</strong> Provides the database, sign-in and server functions for My Palm Reader. It stores your account details (including your email address if you sign in), palm readings, birth charts and tarot readings, and processes palm photos as described in "Palm Photos" above.</li>
+          <li><strong>Google Gemini:</strong> Writes the AI readings and chat answers in My Palm Reader, as described in section 4.</li>
           <li><strong>App Store Payments:</strong> All premium subscriptions are processed directly through Apple StoreKit or Google Play In-App Billing; Night Pipers never sees or stores your credit card details.</li>
         </ul>
 
