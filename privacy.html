@@ -75,7 +75,7 @@
         Privacy Policy
       </h1>
       <p class="hero-subtitle" style="margin-bottom: 0;">
-        Effective Date: September 1, 2026 · Last Updated: September 6, 2026<br>
+        Effective Date: September 1, 2026 · Last Updated: December 23, 2026<br>
         Compliant with Apple App Store Guidelines, Google Play Developer Policies, GDPR & CCPA.
       </p>
     </div>
@@ -94,7 +94,7 @@
 
         <h2>1. Overview & Applications Covered</h2>
         <p>
-          This Privacy Policy explains how <strong>Night Pipers Inc.</strong> ("Night Pipers", "we", "us", or "our") collects, uses, encrypts, and protects your information across our mobile applications (including <strong>Mind Your Stars</strong>, future family of apps) and associated backend cloud services.
+          This Privacy Policy explains how <strong>Night Pipers Inc.</strong> ("Night Pipers", "we", "us", or "our") collects, uses, encrypts, and protects your information across our mobile applications (including <strong>Mind Your Stars</strong>, <strong>My Palm Reader</strong>, future family of apps) and associated backend cloud services.
         </p>
         <p>
           This document serves as the official Privacy Policy referenced in mobile app store listings and in-app redirection links.
@@ -130,12 +130,26 @@
               <td>Stored securely to compile your personal history, reveal recurring emotional patterns, and display self-understanding trends.</td>
             </tr>
             <tr>
+              <td><strong>Palm Photos & Palm Readings</strong> (My Palm Reader)</td>
+              <td>Photos of your palms that you take or choose, the position of points on your hand, and the palm lines found in the photo.</td>
+              <td>Finding your palm lines and preparing your palm reading. See "Palm Photos" below.</td>
+            </tr>
+            <tr>
               <td><strong>Device & Diagnostics</strong></td>
               <td>App version, device model, operating system version, crash reports.</td>
               <td>Maintaining app reliability, debugging performance, and preventing fraudulent activity.</td>
             </tr>
           </tbody>
         </table>
+
+        <h3 id="palm-photos">Palm Photos (My Palm Reader)</h3>
+        <ul>
+          <li><strong>On your phone:</strong> The app keeps your palm photo on your phone so it can show it with your reading.</li>
+          <li><strong>On our server:</strong> To trace your palm lines, the app sends the photo over an encrypted connection to our server, hosted by Supabase. The photo is held in memory only while the lines are traced. It is then deleted and is never saved on our server.</li>
+          <li><strong>Not sent to AI:</strong> Your palm photo is not sent to any AI provider.</li>
+          <li><strong>What is saved:</strong> Your palm reading, including the hand points and palm lines but not the photo, is backed up to your account.</li>
+          <li><strong>Not used to identify you:</strong> We do not use palm photos, hand points or palm lines to identify you.</li>
+        </ul>
 
         <h2 id="data-storage">3. Backend Storage & Security Architecture</h2>
         <p>
@@ -191,6 +205,7 @@
         <ul>
           <li><strong>Authentication Providers:</strong> Apple (Sign in with Apple) and Google (Google Identity Services) for tokenized, secure logins.</li>
           <li><strong>Cloud Infrastructure:</strong> AWS / Google Cloud Platform for hosting encrypted databases and serverless APIs.</li>
+          <li><strong>Supabase:</strong> Provides the database, sign-in and server functions for My Palm Reader. It stores your account details (including your email address if you sign in), palm readings, birth charts and tarot readings, and processes palm photos as described in "Palm Photos" above.</li>
           <li><strong>App Store Payments:</strong> All premium subscriptions are processed directly through Apple StoreKit or Google Play In-App Billing; Night Pipers never sees or stores your credit card details.</li>
         </ul>
 
